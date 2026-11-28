@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#6157d8" />
+  <title>English Adventure — Обучающие модули</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <div class="brand"><span>🐾</span> English Adventure</div>
+    <div class="statbar">
+      <div class="chip">⭐ <span id="xp">0</span> XP</div>
+      <div class="chip">🪙 <span id="coins">0</span> монет</div>
+      <div class="chip">📚 <span id="completed">0</span> уроков</div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="card catpanel">
+      <h2>Знакомьтесь, Пушик!</h2>
+      <p class="subtitle">Твой помощник в английском</p>
+      <div class="catwrap" id="catButton" role="button" tabindex="0" aria-label="Погладить Пушика">
+        <svg class="cat" id="cat" viewBox="0 0 240 260" role="img" aria-label="Рыжий анимированный кот Пушик">
+          <g class="tail">
+            <path d="M167 180 C216 201 230 135 200 124" stroke="#d67b2c" stroke-width="23" stroke-linecap="round" fill="none"/>
+            <path d="M203 124 C211 126 213 130 214 134" stroke="#f0aa5e" stroke-width="8" stroke-linecap="round" fill="none"/>
+          </g>
+          <ellipse cx="120" cy="194" rx="67" ry="56" fill="#ee9d48"/>
+          <ellipse cx="120" cy="207" rx="38" ry="30" fill="#ffcc96"/>
+          <g class="paw-wave">
+            <ellipse cx="68" cy="180" rx="19" ry="34" fill="#f1a654" transform="rotate(24 68 180)"/>
+            <ellipse cx="67" cy="178" rx="10" ry="14" fill="#ffd5a4"/>
+          </g>
+          <ellipse cx="173" cy="192" rx="20" ry="32" fill="#ec9343" transform="rotate(-20 173 192)"/>
+          <path d="M56 83 L43 23 Q43 15 54 22 L91 46 M148 45 L187 22 Q196 15 197 27 L185 87" fill="#e9913d" stroke="#bf6a2d" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M56 58 L52 34 L76 51 M165 51 L188 34 L183 62" fill="#ffbdab"/>
+          <ellipse cx="120" cy="111" rx="83" ry="75" fill="#f0a252"/>
+          <path d="M99 51 L96 34 M120 45 L120 28 M141 51 L144 34" stroke="#ca782d" stroke-width="7" stroke-linecap="round"/>
+          <path d="M53 108 L42 103 M53 123 L43 126 M187 108 L198 103 M187 123 L197 126" stroke="#c8792d" stroke-width="6" stroke-linecap="round"/>
+          <ellipse cx="88" cy="106" rx="19" ry="25" fill="white"/>
+          <ellipse cx="152" cy="106" rx="19" ry="25" fill="white"/>
+          <g class="eye">
+            <ellipse cx="91" cy="109" rx="11" ry="17" fill="#408b65"/>
+            <ellipse cx="149" cy="109" rx="11" ry="17" fill="#408b65"/>
+            <ellipse cx="93" cy="109" rx="5" ry="11" fill="#243d35"/>
+            <ellipse cx="147" cy="109" rx="5" ry="11" fill="#243d35"/>
+            <circle cx="95" cy="103" r="4" fill="white"/>
+            <circle cx="151" cy="103" r="4" fill="white"/>
+          </g>
+          <ellipse cx="76" cy="138" rx="15" ry="8" fill="#f4a494" opacity=".65"/>
+          <ellipse cx="164" cy="138" rx="15" ry="8" fill="#f4a494" opacity=".65"/>
+          <path d="M110 136 Q120 146 130 136 Q120 129 110 136" fill="#b86b6d"/>
+          <path d="M120 143 Q113 156 104 148 M120 143 Q127 156 136 148" stroke="#9d5a42" stroke-width="3" stroke-linecap="round" fill="none"/>
+          <path d="M76 143 L40 137 M76 152 L40 158 M164 143 L200 137 M164 152 L200 158" stroke="#aa6937" stroke-width="2.3" stroke-linecap="round"/>
+          <ellipse cx="84" cy="243" rx="25" ry="14" fill="#ef9c4d"/>
+          <ellipse cx="156" cy="243" rx="25" ry="14" fill="#ef9c4d"/>
+          <path d="M80 247 L80 254 M91 247 L91 254 M152 247 L152 254 M163 247 L163 254" stroke="#cb7838" stroke-width="2"/>
+        </svg>
+      </div>
+      <div class="speech" id="speech" aria-live="polite">Привет! Я Пушик. Давай изучать английский вместе!</div>
+      <div class="btnrow">
+        <button class="secondary" id="pet">🐾 Погладить</button>
+        <button class="secondary" id="hint">💡 Подсказка</button>
+      </div>
+    </aside>
+
+    <main class="card" id="content" aria-live="polite"></main>
+  </div>
+
+  <p class="bottom">English Adventure · 10 модулей · уровни A0–B2 · прогресс сохраняется в этом браузере</p>
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
